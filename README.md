@@ -523,6 +523,15 @@ chmod -R 775 /var/www/blog-solia/public/uploads
 
 Este repositorio se publica como copia de portafolio/cliente. **Las credenciales reales fueron reemplazadas por placeholders**:
 
+### Credenciales admin iniciales (cámbialas al entrar)
+
+Al importar `database/script.sql` se crea la cuenta administradora de ejemplo con estos valores:
+
+- **Correo:** `admin@example.com`
+- **Contraseña:** `ChangeMe123!`
+
+> 🔐 En el despliegue de producción se usa una cuenta `admin@` del dominio del sitio y su contraseña **no se versiona en este repositorio** (se entrega por un canal privado). Cambia la contraseña del administrador inmediatamente después del primer inicio de sesión.
+
 | Elemento | Valor en el repositorio |
 |---|---|
 | Google Client ID | `YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com` |
